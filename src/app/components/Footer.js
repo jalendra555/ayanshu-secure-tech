@@ -5,7 +5,7 @@ export default function Footer() {
 
         {/* Brand */}
         <h2 className="text-xl font-semibold text-cyan-400">
-          CyberSecurity
+          Ayanshu SecureTech
         </h2>
 
         {/* Quick Links */}
